@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Job Clipboard Helper",
+  "description": "Quickly copy common links and job application text snippets from a lightweight popup.",
+  "version": "1.0.0",
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "Job Clipboard Helper",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
+
